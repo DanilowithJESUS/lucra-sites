@@ -1,51 +1,136 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zebulom Burguer · Hamburgueria em Recife PE</title>
-<meta name="description" content="Zebulom Burguer: Hamburgueria em R. José Fernandes Portugal, 160 - Ipsep, Recife. Peça pelo WhatsApp.">
-<meta name="robots" content="noindex">
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zebulom Burguer · Peça online</title><meta name="description" content="Hamburgueria artesanal no Ipsep, com burger suculento, fritas sequinhas e bolinhos bem nordestinos. Peça agora pelo site."><meta name="robots" content="noindex">
+<meta name="theme-color" content="#d9622b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#16120e;--bg2:#211b15;--ink:#f6efe6;--mut:#b9ab9a;--acc:#f2b134;--wa:#25d366}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-.demo{background:var(--acc);color:#1a1206;font-size:14px;text-align:center;padding:9px 14px;font-weight:600}.demo a{color:#1a1206}
-.hero{position:relative;min-height:min(78vh,620px);display:flex;align-items:flex-end;background:#000 center/cover no-repeat}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,18,14,.15) 0%,rgba(22,18,14,.55) 45%,var(--bg) 100%)}
-.hero .w{position:relative;z-index:1;padding-bottom:40px}
-.w{max-width:1040px;margin:0 auto;padding:0 20px}
-.tipo{text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--acc);font-weight:700}
-h1{font-family:"Arial Black","Segoe UI Black",Impact,sans-serif;font-size:clamp(38px,8vw,78px);line-height:.98;margin:10px 0 14px;letter-spacing:-.02em;text-wrap:balance}
-.nota{color:var(--mut);font-size:16px}.nota b{color:var(--ink)}.st{color:var(--acc);letter-spacing:2px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:12px;font-weight:800;text-decoration:none;font-size:17px}
-.btn.wa{background:var(--wa);color:#06260f}.btn.sec{border:2px solid rgba(246,239,230,.35);color:var(--ink)}
-.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-section{padding:56px 0}h2{font-size:28px;margin:0 0 22px;letter-spacing:-.01em}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
-.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-figure{margin:0;background:var(--bg2);border-radius:14px;padding:20px}blockquote{margin:10px 0;color:var(--ink)}figcaption{color:var(--mut);font-size:14px}
-.info{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:760px){.info{grid-template-columns:1fr}}
-.box{background:var(--bg2);border-radius:14px;padding:22px}
-ul.hor{list-style:none;margin:0;padding:0}ul.hor li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);text-transform:capitalize}
-ul.hor li.hoje{color:var(--acc);font-weight:700}ul.hor b{font-weight:500}
-iframe{width:100%;height:260px;border:0;border-radius:12px;margin-top:14px;filter:grayscale(.3)}
-footer{padding:30px 0 100px;color:var(--mut);font-size:14px;text-align:center}
-.fixo{position:fixed;right:16px;bottom:16px;z-index:9;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-@media(prefers-reduced-motion:no-preference){.btn{transition:transform .15s}.btn:hover{transform:translateY(-2px)}}
+:root{--a:#d9622b;--a2:#b8471a;--ink:#1d1611;--mut:#6f6257;--bg:#fbf6ef;--card:#fff;--line:#eadfd2;--ok:#1e9e55}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.disp{font-family:Fraunces,Georgia,serif;font-weight:900;letter-spacing:-.02em;line-height:1}
+.xadrez{height:14px;background:conic-gradient(var(--a) 25%,transparent 0 50%,var(--a) 0 75%,transparent 0) 0 0/28px 28px}
+.demo{background:var(--ink);color:#fff;font-size:13.5px;text-align:center;padding:9px 14px}.demo a{color:#ffd9b8;font-weight:700}
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:rgba(251,246,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topo .w{display:flex;align-items:center;gap:16px;height:64px}
+.marca{font-size:26px;color:var(--a);text-decoration:none}
+.st-aberto{font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;background:#e8f6ee;color:var(--ok)}.st-aberto.f{background:#fbe9e4;color:#b23b1b}
+.topo nav{margin-left:auto;display:flex;gap:22px;font-weight:500}.topo nav a{text-decoration:none}
+@media(max-width:760px){.topo nav{display:none}}
+/* hero */
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;padding-top:24px;gap:24px}}
+.eyebrow{color:var(--a);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.hero h1{font-size:clamp(44px,7vw,84px);margin:12px 0 16px}
+.hero p{font-size:19px;color:var(--mut);max-width:520px;margin:0 0 24px}
+.nota{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-weight:500}.st{color:#f0a500;letter-spacing:2px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:700 16px "DM Sans",sans-serif;padding:15px 24px;border-radius:14px;text-decoration:none}
+.btn.p{background:var(--a);color:#fff}.btn.s{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,.add:focus-visible,a:focus-visible{outline:3px solid var(--a2);outline-offset:3px}
+.foto-hero{position:relative}.foto-hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 30px 60px -20px rgba(60,30,10,.45)}
+.selo{position:absolute;left:-14px;bottom:28px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 14px 30px rgba(0,0,0,.15);font-weight:700}
+.selo small{display:block;color:var(--mut);font-weight:500}
+ul.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:22px 0 0}ul.chips li{background:#fff;border:1px solid var(--line);padding:7px 12px;border-radius:999px;font-size:14px}
+/* cardapio */
+section{padding:64px 0}h2{font-size:clamp(32px,4.5vw,48px);margin:0 0 10px}.sub{color:var(--mut);margin:0 0 28px}
+.abas{position:sticky;top:64px;z-index:15;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:12px 0;margin-bottom:12px;scrollbar-width:none}
+.abas a{flex:none;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.cat{margin:30px 0 8px;font-size:28px}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.item img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.item .c{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item h3{margin:0;font-size:19px}.item p{margin:0;color:var(--mut);font-size:14.5px;flex:1}
+.tag{align-self:flex-start;background:var(--a2);color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px}
+.linha{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.preco{font-weight:800;font-size:20px;font-variant-numeric:tabular-nums}
+.add{border:0;background:var(--a);color:#fff;font:700 15px "DM Sans";padding:10px 16px;border-radius:12px;cursor:pointer}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.lista .item{flex-direction:row;align-items:center;padding:14px 16px;gap:14px}.lista .item .c{padding:0}
+/* resto */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.galeria img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.galeria img:first-child{grid-column:span 2;grid-row:span 2}@media(max-width:700px){.galeria{grid-template-columns:repeat(2,1fr)}}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}blockquote{margin:10px 0 12px;font-size:16px}figcaption{color:var(--mut);font-weight:700;font-size:14px}
+.info{display:grid;grid-template-columns:1fr 1.2fr;gap:20px}@media(max-width:800px){.info{grid-template-columns:1fr}}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.hor{list-style:none;margin:0;padding:0}.hor li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-variant-numeric:tabular-nums}.hor li.hoje{color:var(--a);font-weight:700}
+iframe{width:100%;height:300px;border:0;border-radius:14px;margin-top:14px}
+footer{background:var(--ink);color:#d8cfc5;padding:40px 0 120px;margin-top:40px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+/* carrinho */
+.barra{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:30;width:min(560px,calc(100% - 24px));display:none}
+.barra.on{display:block}.barra button{width:100%;justify-content:space-between;box-shadow:0 16px 34px rgba(0,0,0,.28)}
+.fundo{position:fixed;inset:0;background:rgba(20,12,6,.5);z-index:40;display:none}.fundo.on{display:block}
+.gaveta{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:41;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+.gaveta.on{transform:none}.gaveta header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.gaveta .corpo{flex:1;overflow:auto;padding:16px 20px}.gaveta footer{padding:16px 20px;margin:0;background:#fff;color:var(--ink);border-top:1px solid var(--line)}
+.li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.qt{display:flex;align-items:center;gap:8px}
+.qt button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;cursor:pointer}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.seg{display:flex;gap:8px}.seg label{flex:1;margin:0;font-weight:500;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;background:#fff;cursor:pointer}.seg input{display:none}.seg input:checked+span{color:var(--a);font-weight:800}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:20px;margin-bottom:12px}
+.x{background:none;border:0;font-size:26px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<div class="demo">✨ Prévia do site criada pela LucraSites para a Zebulom Burguer. <a href="https://wa.me/558398908767?text=Ol%C3%A1%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Zebulom%20Burguer%20e%20quero%20saber%20mais.">Gostou? Toque aqui</a></div>
-<header class="hero" style="background-image:url('f0.jpg')"><div class="w">
-<div class="tipo">Hamburgueria · Recife PE</div>
-<h1>Zebulom Burguer</h1><div class="nota"><span class="st">★★★★★</span> <b>5.0</b> · 140 avaliações no Google</div>
-<div class="cta"><a class="btn wa" href="https://wa.me/5581996118385?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Zebulom%20Burguer%20e%20quero%20fazer%20um%20pedido%20%F0%9F%98%8B">Pedir no WhatsApp</a><a class="btn sec" href="https://maps.google.com/?cid=4785665622336769026&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Como chegar</a></div>
-</div></header>
+<div class="demo">✨ Prévia criada pela <b>LucraSites</b> para a Zebulom Burguer. Acompanhamentos e bebidas com preços do cardápio real; burgers e taxa de entrega são de exemplo. <a href="https://wa.me/558398908767?text=Ol%C3%A1%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Zebulom%20Burguer%20e%20quero%20saber%20mais.">Quero esse site →</a></div>
+<div class="topo"><div class="w"><a class="marca disp" href="#">Zebulom Burguer</a><span id="status" class="st-aberto"></span>
+<nav><a href="#cardapio">Cardápio</a><a href="#avaliacoes">Avaliações</a><a href="#onde">Onde estamos</a></nav></div></div>
+<header class="hero"><div class="w">
+<div><div class="eyebrow">Hamburgueria artesanal · Ipsep · Recife</div><h1 class="disp">Burger de verdade,<br>do jeito que a gente gosta.</h1><p>Hamburgueria artesanal no Ipsep, com burger suculento, fritas sequinhas e bolinhos bem nordestinos. Peça agora pelo site.</p>
+<div class="nota"><span class="st">★★★★★</span><span><b>5.0</b> · 140 avaliações no Google</span></div>
+<div class="cta"><a class="btn p" href="#cardapio">Ver cardápio e pedir</a><a class="btn s" href="https://maps.google.com/?cid=4785665622336769026&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Como chegar</a></div>
+<ul class="chips"><li>🛵 Delivery</li><li>🏃 Retirada</li><li>🍽️ Comer no local</li><li>💳 Cartão e aproximação</li><li>👶 Cardápio infantil</li></ul></div>
+<div class="foto-hero"><img src="hero.jpg" alt="Burger da Zebulom Burguer"><div class="selo">🛵 Delivery e retirada<small>Peça pelo site, chega no WhatsApp</small></div></div>
+</div><div class="xadrez"></div></header>
 <main>
-<section><div class="w"><h2>Nossos lanches</h2><div class="gal"><img src="f1.jpg" alt="Foto da Zebulom Burguer" loading="lazy"><img src="f2.jpg" alt="Foto da Zebulom Burguer" loading="lazy"><img src="f3.jpg" alt="Foto da Zebulom Burguer" loading="lazy"><img src="f4.jpg" alt="Foto da Zebulom Burguer" loading="lazy"><img src="f5.jpg" alt="Foto da Zebulom Burguer" loading="lazy"></div></div></section>
-<section><div class="w"><h2>O que os clientes dizem</h2><div class="revs"><figure><div class="st">★★★★★</div><blockquote>Muito bons os hambúrgueres do Zebulom. O atendimento é incrível, garçom e demais funcionários são bem atenciosos. Fomos tratados como empresarios moradores do Leblon. Com direito a café, álcool para limpar as mãos depois da refeição e promessa de molho à vonta…</blockquote><figcaption>Carol Silva</figcaption></figure><figure><div class="st">★★★★★</div><blockquote>Eu só não vou mais porque engorda, hahaha mas não existe em Recife um hambúrguer mais gostoso. A sabor da carne, a qualidade e crocancia do bacon, a batatinha no ponto. Nossa! O melhor de todos! Só ingrediente selecionado! Super recomendo. E o atendimento impe…</blockquote><figcaption>Mariane Guaraná</figcaption></figure><figure><div class="st">★★★★★</div><blockquote>A recepção e maravilhosa, fomos muito bem atendidos.
-O hamburguer e suculento e saboroso, e os molhos incríveis.
-Valeu muito a pena conhecer aqui, vale cada estrela que possui nas avaliações.</blockquote><figcaption>Isolda Barros Bezerra</figcaption></figure></div></div></section>
-<section><div class="w info">
-<div class="box"><h2>Horário</h2><ul class="hor"><li class=""><span>segunda-feira</span><b>Fechado</b></li><li class=""><span>terça-feira</span><b>17:00 – 23:30</b></li><li class=""><span>quarta-feira</span><b>17:00 – 23:30</b></li><li class=""><span>quinta-feira</span><b>17:00 – 23:30</b></li><li class="hoje"><span>sexta-feira</span><b>17:00 – 00:30</b></li><li class=""><span>sábado</span><b>17:00 – 00:30</b></li><li class=""><span>domingo</span><b>17:00 – 23:00</b></li></ul></div>
-<div class="box"><h2>Onde estamos</h2><div>R. José Fernandes Portugal, 160 - Ipsep, Recife - PE, 51190-250</div><iframe src="https://maps.google.com/maps?q=Zebulom%20Burguer%20R.%20Jos%C3%A9%20Fernandes%20Portugal%2C%20160%20-%20Ipsep%2C%20Recife%20-%20PE%2C%2051190-250&amp;output=embed" loading="lazy" title="Mapa"></iframe></div>
+<section id="cardapio"><div class="w"><h2 class="disp">Cardápio</h2><p class="sub">Escolha, adicione no carrinho e o pedido chega pronto no nosso WhatsApp.</p>
+<div class="abas"><a href="#cat-0">🍔 Burgers</a><a href="#cat-1">🔥 Combos</a><a href="#cat-2">🍟 Acompanhamentos</a><a href="#cat-3">🥤 Bebidas</a></div><div id="menu"></div></div></section>
+<section style="padding-top:0"><div class="w"><h2 class="disp">Do nosso jeito</h2><p class="sub">Mesas na calçada, clima de bairro e burger feito na hora. Vem com a família ou peça em casa.</p><div class="galeria"><img src="g1.jpg" alt="" loading="lazy"><img src="g2.jpg" alt="" loading="lazy"><img src="g3.jpg" alt="" loading="lazy"><img src="g4.jpg" alt="" loading="lazy"><img src="g5.jpg" alt="" loading="lazy"></div></div></section>
+<section id="avaliacoes"><div class="w"><h2 class="disp">Quem provou, aprova</h2><p class="sub">Avaliações reais de clientes no Google.</p><div class="revs"><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Fantastic burgers and fries.</blockquote><figcaption>Ryan Fishburn</figcaption></figure><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Top</blockquote><figcaption>Ricardo Lima</figcaption></figure><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Muito bons os hambúrgueres do Zebulom. O atendimento é incrível, garçom e demais funcionários são bem atenciosos. Fomos tratados como empresarios moradores do Leblon. Com direito a café, álcool para limpar as mãos…</blockquote><figcaption>Carol Silva</figcaption></figure></div></div></section>
+<section id="onde"><div class="w info">
+<div class="box"><h2 class="disp" style="font-size:30px">Horário</h2><ul class="hor" id="hor"></ul></div>
+<div class="box"><h2 class="disp" style="font-size:30px">Onde estamos</h2><div>R. José Fernandes Portugal, 160 - Ipsep, Recife - PE, 51190-250</div><iframe src="https://maps.google.com/maps?q=Zebulom%20Burguer%20R.%20Jos%C3%A9%20Fernandes%20Portugal%2C%20160%20-%20Ipsep%2C%20Recife%20-%20PE%2C%2051190-250&amp;output=embed" loading="lazy" title="Mapa de como chegar"></iframe></div>
 </div></section>
 </main>
-<footer>© 2026 Zebulom Burguer</footer>
-<a class="btn wa fixo" href="https://wa.me/5581996118385?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Zebulom%20Burguer%20e%20quero%20fazer%20um%20pedido%20%F0%9F%98%8B" aria-label="Pedir no WhatsApp">💬 Pedir</a>
-</body></html>
+<footer><div class="w"><div><div class="disp" style="font-size:28px;color:#fff">Zebulom Burguer</div><div>R. José Fernandes Portugal, 160 - Ipsep, Recife - PE, 51190-250</div></div><div>Pedidos pelo WhatsApp<br><b style="color:#fff">(81) 99611-8385</b></div></div></footer>
+<div class="barra" id="barra"><button class="btn p" onclick="abre()"><span>🛒 Ver pedido · <b id="qtd">0</b> itens</span><b id="totb">R$ 0,00</b></button></div>
+<div class="fundo" id="fundo" onclick="fecha()"></div>
+<aside class="gaveta" id="gav" aria-label="Seu pedido"><header><b class="disp" style="font-size:24px">Seu pedido</b><button class="x" onclick="fecha()" aria-label="Fechar">×</button></header>
+<div class="corpo"><div id="itens"></div>
+<label>Seu nome</label><input id="fnome" autocomplete="name">
+<label>Como quer receber?</label><div class="seg"><label><input type="radio" name="tipo" value="Entrega" checked onchange="pinta()"><span>🛵 Entrega</span></label><label><input type="radio" name="tipo" value="Retirada" onchange="pinta()"><span>🏃 Retirada</span></label></div>
+<div id="bend"><label>Endereço de entrega</label><input id="fend" autocomplete="street-address" placeholder="Rua, número, bairro"></div>
+<label>Pagamento</label><select id="fpag"><option>Pix</option><option>Cartão (na entrega)</option><option>Dinheiro</option></select>
+<label>Observação</label><textarea id="fobs" rows="2" placeholder="Ex.: sem cebola, ponto da carne…"></textarea></div>
+<footer><div class="tot"><span>Total</span><span id="tot">R$ 0,00</span></div><button class="btn p" style="width:100%" onclick="envia()">Enviar pedido no WhatsApp</button></footer></aside>
+<script>
+const D={"nome": "Zebulom Burguer", "fone": "5581996118385", "cardapio": [{"nome": "🍔 Burgers", "itens": [{"nome": "Zebulom Salada", "desc": "Pão brioche, burger 160g, queijo, alface americana, tomate e molho da casa.", "preco": 38, "foto": "b1.jpg", "tag": "Mais pedido"}, {"nome": "Zebulom Crocante", "desc": "Burger 160g coberto com cheddar cremoso e chips crocantes de milho.", "preco": 44, "foto": "b2.jpg", "tag": "Assinatura"}, {"nome": "Zebulom Cheddar Duplo", "desc": "Dois burgers, muito cheddar cremoso e farofa crocante por cima.", "preco": 52, "foto": "b3.jpg"}, {"nome": "Zebulom Cebola Caramelizada", "desc": "Burger 160g, queijo derretido e cebola caramelizada no ponto.", "preco": 42, "foto": "b4.jpg"}, {"nome": "Zebulom Desfiado", "desc": "Carne desfiada suculenta, queijo e molho especial no pão macio.", "preco": 40, "foto": "b5.jpg"}]}, {"nome": "🔥 Combos", "itens": [{"nome": "Combo Zebulom", "desc": "Qualquer burger + fritas 300g + refrigerante lata.", "preco": 55, "foto": "c1.jpg", "tag": "Economize"}]}, {"nome": "🍟 Acompanhamentos", "itens": [{"nome": "Fritas Zebulom", "desc": "300g de batatas palito sequinhas, crocantes por fora e macias por dentro.", "preco": 15}, {"nome": "Fritas com Cheddar e Bacon", "desc": "300g de fritas cobertas com cheddar cremoso e bacon crocante.", "preco": 25}, {"nome": "Onion Rings Zebulom", "desc": "10 anéis de cebola empanados e crocantes.", "preco": 18}, {"nome": "Bolinho de pepperoni com queijo", "desc": "10 bolinhos crocantes e bem sequinhos.", "preco": 30}, {"nome": "Bolinho de charque", "desc": "10 bolinhos de charque, bem nordestinos.", "preco": 30}, {"nome": "Almofadinha de queijo gouda", "desc": "10 almofadinhas de queijo gouda especial.", "preco": 30}], "lista": true}, {"nome": "🥤 Bebidas", "itens": [{"nome": "Milkshake Zebulom Especial", "desc": "Ninho com Nutella, doce de leite ou Ovomaltine.", "preco": 16}, {"nome": "Milkshake Zebulom", "desc": "Morango ou chocolate.", "preco": 12}, {"nome": "Refrigerante lata", "preco": 7}, {"nome": "Refrigerante 1L", "preco": 12}, {"nome": "H2OH Limoneto", "preco": 7}, {"nome": "Suco de morango (fruta)", "preco": 10}, {"nome": "Suco (polpa)", "preco": 8}, {"nome": "Água mineral sem gás", "preco": 3}, {"nome": "Água mineral com gás", "preco": 4}], "lista": true}], "horas": [["17:00", "23:00"], null, ["17:00", "23:30"], ["17:00", "23:30"], ["17:00", "23:30"], ["17:00", "00:30"], ["17:00", "00:30"]], "taxa": 6, "pix": ""};const R=v=>'R$ '+v.toFixed(2).replace('.',',');const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const car={};
+document.getElementById('menu').innerHTML=D.cardapio.map((c,i)=>`<h3 class="cat disp" id="cat-${i}">${esc(c.nome)}</h3><div class="${c.lista?'lista':'grade'}">`+c.itens.map((it,j)=>`<article class="item">${it.foto?`<img src="${it.foto}" alt="${esc(it.nome)}" loading="lazy">`:''}<div class="c">${it.tag?`<span class="tag">${esc(it.tag)}</span>`:''}<h3>${esc(it.nome)}</h3>${it.desc?`<p>${esc(it.desc)}</p>`:''}<div class="linha"><span class="preco">${R(it.preco)}</span><button class="add" onclick="add(${i},${j})">+ Adicionar</button></div></div></article>`).join('')+'</div>').join('');
+function add(i,j){const k=i+'-'+j;car[k]=(car[k]||0)+1;pinta();}
+function mud(k,d){car[k]=(car[k]||0)+d;if(car[k]<=0)delete car[k];pinta();}
+function lista(){return Object.entries(car).map(([k,q])=>{const[i,j]=k.split('-');const it=D.cardapio[i].itens[j];return{k,q,it}})}
+function total(){let t=lista().reduce((a,x)=>a+x.q*x.it.preco,0);if(document.querySelector('input[name=tipo]:checked').value==='Entrega'&&t>0)t+=D.taxa;return t}
+function pinta(){const L=lista(),n=L.reduce((a,x)=>a+x.q,0);document.getElementById('barra').classList.toggle('on',n>0);document.getElementById('qtd').textContent=n;
+ const ent=document.querySelector('input[name=tipo]:checked').value==='Entrega';document.getElementById('bend').style.display=ent?'':'none';
+ document.getElementById('itens').innerHTML=L.map(x=>`<div class="li"><div><b>${esc(x.it.nome)}</b><br><small>${R(x.it.preco)}</small></div><div class="qt"><button onclick="mud('${x.k}',-1)" aria-label="Tirar um">−</button><b>${x.q}</b><button onclick="mud('${x.k}',1)" aria-label="Pôr mais um">+</button></div></div>`).join('')+(ent&&L.length?`<div class="li"><span>Taxa de entrega</span><b>${R(D.taxa)}</b></div>`:'')||'<p>Seu carrinho está vazio.</p>';
+ document.getElementById('tot').textContent=R(total());document.getElementById('totb').textContent=R(total());}
+function abre(){document.getElementById('gav').classList.add('on');document.getElementById('fundo').classList.add('on')}
+function fecha(){document.getElementById('gav').classList.remove('on');document.getElementById('fundo').classList.remove('on')}
+function envia(){const L=lista();if(!L.length)return;const tipo=document.querySelector('input[name=tipo]:checked').value;const nome=document.getElementById('fnome').value.trim(),end=document.getElementById('fend').value.trim();
+ if(!nome){alert('Coloca seu nome 🙂');return}if(tipo==='Entrega'&&!end){alert('Coloca o endereço de entrega');return}
+ let m=`*Pedido pelo site* 🍔\n\n`+L.map(x=>`${x.q}x ${x.it.nome} — ${R(x.q*x.it.preco)}`).join('\n');
+ if(tipo==='Entrega')m+=`\nTaxa de entrega — ${R(D.taxa)}`;
+ m+=`\n\n*Total: ${R(total())}*\n\n👤 ${nome}\n${tipo==='Entrega'?'🛵 Entrega: '+end:'🏃 Retirada no local'}\n💳 ${document.getElementById('fpag').value}`;
+ const o=document.getElementById('fobs').value.trim();if(o)m+=`\n📝 ${o}`;
+ location.href='https://wa.me/'+D.fone+'?text='+encodeURIComponent(m);}
+// horário + aberto agora
+(function(){const dn=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],h=new Date(),d=h.getDay(),min=h.getHours()*60+h.getMinutes();
+ document.getElementById('hor').innerHTML=[1,2,3,4,5,6,0].map(i=>{const x=D.horas[i];return`<li class="${i===d?'hoje':''}"><span>${dn[i]}</span><b>${x?x[0]+' – '+x[1]:'Fechado'}</b></li>`}).join('');
+ const t=s=>{const[a,b]=s.split(':');return+a*60+ +b};const hj=D.horas[d],on=hj&&(t(hj[1])<t(hj[0])?(min>=t(hj[0])||min<t(hj[1])):(min>=t(hj[0])&&min<t(hj[1])));
+ const el=document.getElementById('status');el.textContent=on?'● Aberto agora':(hj?'Abre hoje às '+hj[0]:'Fechado hoje');if(!on)el.classList.add('f');})();
+pinta();
+</script></body></html>
