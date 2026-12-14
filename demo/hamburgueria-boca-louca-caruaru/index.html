@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>hamburgueria Boca louca · Peça online</title><meta name="description" content="Lanchonete tradicional no Maurício de Nassau, em Caruaru, com hambúrgueres e o clássico sanduíche de picanha."><meta name="robots" content="noindex">
+<meta name="theme-color" content="#C8102E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--a:#C8102E;--a2:#8E0A20;--ink:#1c1712;--mut:#6d6257;--bg:#f4ede2;--paper:#fbf7f0;--line:#1c1712}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;font-stretch:100%;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.disp{font-stretch:62%;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.88}
+.xadrez{height:18px;background:conic-gradient(var(--a) 25%,var(--paper) 0 50%,var(--a) 0 75%,var(--paper) 0) 0 0/36px 36px}
+.demo{background:var(--ink);color:#efe6da;font-size:13px;text-align:center;padding:8px 14px}.demo a{color:#ffc79a;font-weight:700}
+.topo{position:sticky;top:0;z-index:20;background:var(--a);color:#fff}
+.topo .w{display:flex;align-items:center;gap:18px;height:60px}
+.marca{font-size:30px;text-decoration:none}
+.st-aberto{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:4px 8px;border:2px solid #fff}.st-aberto.f{opacity:.85}
+.topo nav{margin-left:auto;display:flex;gap:24px;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.04em}.topo nav a{text-decoration:none}
+@media(max-width:760px){.topo nav{display:none}}
+.hero{background:var(--paper)}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;padding:0}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.hero .txt{order:2}}
+.hero .txt{padding:56px 40px 48px 20px;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-weight:700;font-size:14px;color:var(--mut)}
+.hero h1{font-size:clamp(60px,9vw,128px);margin:14px 0 18px;color:var(--ink)}.hero h1 span{color:var(--a)}
+.hero p{font-size:18px;color:var(--mut);max-width:470px;margin:0 0 22px}
+.nota{font-weight:700;margin-bottom:24px;font-size:15px}.st{color:var(--a);letter-spacing:1px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:800 15px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:16px 22px;border-radius:2px;text-decoration:none}
+.btn.p{background:var(--ink);color:#fff}.btn.s{background:transparent;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
+.btn:focus-visible,.add:focus-visible,a:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.foto-hero{position:relative;min-height:420px}.foto-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.servicos{margin:26px 0 0;font-size:14px;color:var(--mut)}.servicos b{color:var(--ink)}
+section{padding:72px 0}
+.tit{display:flex;align-items:baseline;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:10px;margin-bottom:26px}
+.tit h2{font-size:clamp(46px,7vw,84px);margin:0}.tit span{color:var(--mut);font-size:15px;margin-left:auto;max-width:360px;text-align:right}
+@media(max-width:700px){.tit{flex-direction:column;align-items:flex-start;gap:6px}.tit span{margin:0;text-align:left}}
+.abas{position:sticky;top:60px;z-index:15;background:var(--bg);display:flex;gap:0;overflow-x:auto;margin-bottom:8px;scrollbar-width:none;border-bottom:1px solid rgba(28,23,18,.15)}
+.abas a{flex:none;text-decoration:none;font-weight:800;text-transform:uppercase;font-size:14px;letter-spacing:.05em;padding:14px 16px}.abas a:hover{color:var(--a)}
+.cat{font-size:40px;margin:44px 0 14px;color:var(--a)}
+.grade{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}@media(max-width:760px){.grade{grid-template-columns:1fr}}
+.item{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:18px 0;border-bottom:1px dashed rgba(28,23,18,.3);align-items:start}
+.item img{width:120px;height:120px;object-fit:cover}
+.item .c{display:flex;flex-direction:column;gap:4px}
+.item h3{margin:0;font-size:19px;font-weight:800;display:flex;align-items:baseline;gap:8px}
+.item h3 .dots{flex:1;border-bottom:2px dotted rgba(28,23,18,.35);transform:translateY(-4px)}
+.preco{font-weight:900;font-variant-numeric:tabular-nums;font-stretch:80%;font-size:21px}
+.item p{margin:0;color:var(--mut);font-size:14.5px}
+.tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--a)}
+.add{align-self:flex-start;margin-top:8px;border:0;background:none;color:var(--ink);font:800 13px Archivo;text-transform:uppercase;letter-spacing:.06em;padding:0;cursor:pointer;border-bottom:2px solid var(--a)}
+.add:hover{color:var(--a)}
+.lista{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}@media(max-width:760px){.lista{grid-template-columns:1fr}}.lista .item{grid-template-columns:1fr}
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:220px;gap:6px}.galeria img{width:100%;height:100%;object-fit:cover}
+.galeria img:first-child{grid-row:span 2}@media(max-width:700px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:160px}}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}@media(max-width:800px){.revs{grid-template-columns:1fr;gap:28px}}
+figure{margin:0}blockquote{margin:8px 0 12px;font-size:19px;line-height:1.4;font-weight:500}figcaption{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.info{display:grid;grid-template-columns:1fr 1.3fr;gap:48px}@media(max-width:800px){.info{grid-template-columns:1fr}}
+.info h3{font-size:34px;margin:0 0 14px}
+.hor{list-style:none;margin:0;padding:0}.hor li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(28,23,18,.15);font-variant-numeric:tabular-nums}.hor li.hoje{color:var(--a);font-weight:800}
+iframe{width:100%;height:300px;border:0;margin-top:14px;filter:grayscale(1) contrast(1.05)}
+footer{background:var(--ink);color:#cfc5b9;padding:44px 0 120px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.barra{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:30;width:min(560px,calc(100% - 24px));display:none}
+.barra.on{display:block}.barra button{width:100%;justify-content:space-between;background:var(--a)}
+.fundo{position:fixed;inset:0;background:rgba(20,12,6,.55);z-index:40;display:none}.fundo.on{display:block}
+.gaveta{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--paper);z-index:41;transform:translateX(100%);transition:transform .22s;display:flex;flex-direction:column}
+.gaveta.on{transform:none}.gaveta header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;background:var(--a);color:#fff}
+.gaveta .corpo{flex:1;overflow:auto;padding:16px 20px}.gaveta footer{padding:16px 20px;margin:0;background:var(--paper);color:var(--ink);border-top:3px solid var(--ink)}
+.li{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(28,23,18,.3)}.qt{display:flex;align-items:center;gap:8px}
+.qt button{width:30px;height:30px;border:2px solid var(--ink);background:none;font-size:16px;font-weight:800;cursor:pointer}
+label{display:block;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin:16px 0 6px}input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:2px solid var(--ink);border-radius:0;background:#fff}
+.seg{display:flex;gap:0}.seg label{flex:1;margin:0;text-transform:none;letter-spacing:0;font-size:15px;border:2px solid var(--ink);padding:10px;text-align:center;cursor:pointer}.seg label+label{border-left:0}.seg input{display:none}.seg label:has(input:checked){background:var(--ink);color:#fff}
+.tot{display:flex;justify-content:space-between;font-weight:900;font-size:22px;margin-bottom:12px;font-stretch:80%}
+.x{background:none;border:0;font-size:28px;color:#fff;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="demo">✨ Prévia criada pela <b>LucraSites</b> para a hamburgueria Boca louca. Fotos reais da casa; nomes, preços e taxa de entrega são de exemplo. <a href="https://wa.me/558398908767?text=Ol%C3%A1%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20hamburgueria%20Boca%20louca%20e%20quero%20saber%20mais.">Quero esse site →</a></div>
+<div class="topo"><div class="w"><a class="marca disp" href="#">hamburgueria Boca louca</a><span id="status" class="st-aberto"></span>
+<nav><a href="#cardapio">Cardápio</a><a href="#avaliacoes">Avaliações</a><a href="#onde">Onde estamos</a></nav></div></div>
+<header class="hero"><div class="w">
+<div class="txt"><div class="eyebrow">Lanchonete — Maurício de Nassau, Caruaru</div><h1 class="disp">Sabor que deixa a <span>Boca Louca</span></h1><p>Lanchonete tradicional no Maurício de Nassau, em Caruaru, com hambúrgueres e o clássico sanduíche de picanha.</p>
+<div class="nota"><span class="st">★★★★★</span> 4.5 no Google · 266 avaliações</div>
+<div class="cta"><a class="btn p" href="#cardapio">Ver cardápio e pedir</a><a class="btn s" href="https://maps.google.com/?cid=7633858018808807050&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Como chegar</a></div>
+<div class="servicos"><b>Delivery</b> / <b>Retirada</b> / <b>Mesas no local</b> / <b>Cartão e aproximação</b></div></div>
+<div class="foto-hero"><img src="hero.jpg" alt="Burger da hamburgueria Boca louca"></div>
+</div></header>
+<main>
+<section id="cardapio"><div class="w"><div class="tit"><h2 class="disp">Cardápio</h2><span>Monte seu pedido aqui e ele chega pronto no nosso WhatsApp.</span></div>
+<div class="abas"><a href="#cat-0">Destaques da casa</a></div><div id="menu"></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="tit"><h2 class="disp">A casa</h2><span>Ambiente simples e aconchegante, com mesas amplas e atendimento no balcão ou por delivery.</span></div><div class="galeria"><img src="g0.jpg" alt="" loading="lazy"><img src="g1.jpg" alt="" loading="lazy"><img src="g2.jpg" alt="" loading="lazy"><img src="g3.jpg" alt="" loading="lazy"><img src="g4.jpg" alt="" loading="lazy"></div></div></section>
+<section id="avaliacoes"><div class="w"><div class="tit"><h2 class="disp">Quem provou</h2><span>Avaliações de clientes no Google.</span></div><div class="revs"><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Top</blockquote><figcaption>Luizinn Alves</figcaption></figure><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Top</blockquote><figcaption>Jonathan Renato Renato</figcaption></figure><figure><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Rápido e gostoso!
+Pedi &quot;frago maravilha&quot; $18, &quot;passaporte&quot; $11, batata simples $11. Tava tudo muito bom!!
+A maionese é massa!</blockquote><figcaption>Marcela Lira</figcaption></figure></div></div></section>
+<section id="onde"><div class="w info">
+<div><h3 class="disp">Horário</h3><ul class="hor" id="hor"></ul></div>
+<div><h3 class="disp">Onde estamos</h3><div>R. Frei Caneca, 398 - Maurício de Nassau, Caruaru - PE, 55012-330</div><iframe src="https://maps.google.com/maps?q=hamburgueria%20Boca%20louca%20R.%20Frei%20Caneca%2C%20398%20-%20Maur%C3%ADcio%20de%20Nassau%2C%20Caruaru%20-%20PE%2C%2055012-330&amp;output=embed" loading="lazy" title="Mapa de como chegar"></iframe></div>
+</div></section>
+</main>
+<footer><div class="w"><div><div class="disp" style="font-size:44px;color:#fff">hamburgueria Boca louca</div><div>R. Frei Caneca, 398 - Maurício de Nassau, Caruaru - PE, 55012-330</div></div><div>Pedidos pelo WhatsApp<br><b style="color:#fff">(81) 99640-3569</b></div></div></footer>
+<div class="barra" id="barra"><button class="btn p" onclick="abre()"><span>Ver pedido · <b id="qtd">0</b> itens</span><b id="totb">R$ 0,00</b></button></div>
+<div class="fundo" id="fundo" onclick="fecha()"></div>
+<aside class="gaveta" id="gav" aria-label="Seu pedido"><header><b class="disp" style="font-size:34px">Seu pedido</b><button class="x" onclick="fecha()" aria-label="Fechar">×</button></header>
+<div class="corpo"><div id="itens"></div>
+<label>Seu nome</label><input id="fnome" autocomplete="name">
+<label>Como quer receber?</label><div class="seg"><label><input type="radio" name="tipo" value="Entrega" checked onchange="pinta()"><span>Entrega</span></label><label><input type="radio" name="tipo" value="Retirada" onchange="pinta()"><span>Retirada</span></label></div>
+<div id="bend"><label>Endereço de entrega</label><input id="fend" autocomplete="street-address" placeholder="Rua, número, bairro"></div>
+<label>Pagamento</label><select id="fpag"><option>Pix</option><option>Cartão (na entrega)</option><option>Dinheiro</option></select>
+<label>Observação</label><textarea id="fobs" rows="2" placeholder="Ex.: sem cebola, ponto da carne…"></textarea></div>
+<footer><div class="tot"><span>Total</span><span id="tot">R$ 0,00</span></div><button class="btn p" style="width:100%" onclick="envia()">Enviar pedido no WhatsApp</button></footer></aside>
+<script>
+const D={"nome": "hamburgueria Boca louca", "fone": "5581996403569", "cardapio": [{"nome": "Destaques da casa", "itens": [{"nome": "Boca Louca Bacon", "desc": "Hambúrguer no pão com gergelim, bacon crocante, queijo derretido, tomate e alface.", "preco": 32.0, "foto": "l0.jpg", "tag": "Mais pedido"}, {"nome": "Boca Louca Milho", "desc": "Hambúrguer com queijo derretido, milho, alface e bacon no pão com gergelim.", "preco": 30.0, "foto": "l1.jpg", "tag": ""}, {"nome": "Boca Louca Salada", "desc": "Sanduíche com presunto, bacon, queijo, tomate e alface no pão macio.", "preco": 26.0, "foto": "l2.jpg", "tag": ""}, {"nome": "Picanha com Fritas", "desc": "Sanduíche de picanha com salada e maionese, servido com porção de batata frita com queijo.", "preco": 38.0, "foto": "l3.jpg", "tag": ""}]}], "horas": [["19:00", "04:00"], ["19:00", "03:00"], ["19:00", "03:00"], ["19:00", "04:00"], ["19:00", "04:00"], ["19:00", "05:00"], ["19:00", "05:00"]], "taxa": 6, "pix": ""};const R=v=>'R$ '+v.toFixed(2).replace('.',',');const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const car={};
+document.getElementById('menu').innerHTML=D.cardapio.map((c,i)=>`<h3 class="cat disp" id="cat-${i}">${esc(c.nome)}</h3><div class="${c.lista?'lista':'grade'}">`+c.itens.map((it,j)=>`<article class="item">${it.foto?`<img src="${it.foto}" alt="${esc(it.nome)}" loading="lazy">`:''}<div class="c">${it.tag?`<span class="tag">${esc(it.tag)}</span>`:''}<h3>${esc(it.nome)}<span class="dots"></span><span class="preco">${R(it.preco).replace('R$ ','')}</span></h3>${it.desc?`<p>${esc(it.desc)}</p>`:''}<button class="add" onclick="add(${i},${j})">Adicionar</button></div></article>`).join('')+'</div>').join('');
+function add(i,j){const k=i+'-'+j;car[k]=(car[k]||0)+1;pinta();}
+function mud(k,d){car[k]=(car[k]||0)+d;if(car[k]<=0)delete car[k];pinta();}
+function lista(){return Object.entries(car).map(([k,q])=>{const[i,j]=k.split('-');const it=D.cardapio[i].itens[j];return{k,q,it}})}
+function total(){let t=lista().reduce((a,x)=>a+x.q*x.it.preco,0);if(document.querySelector('input[name=tipo]:checked').value==='Entrega'&&t>0)t+=D.taxa;return t}
+function pinta(){const L=lista(),n=L.reduce((a,x)=>a+x.q,0);document.getElementById('barra').classList.toggle('on',n>0);document.getElementById('qtd').textContent=n;
+ const ent=document.querySelector('input[name=tipo]:checked').value==='Entrega';document.getElementById('bend').style.display=ent?'':'none';
+ document.getElementById('itens').innerHTML=L.map(x=>`<div class="li"><div><b>${esc(x.it.nome)}</b><br><small>${R(x.it.preco)}</small></div><div class="qt"><button onclick="mud('${x.k}',-1)" aria-label="Tirar um">−</button><b>${x.q}</b><button onclick="mud('${x.k}',1)" aria-label="Pôr mais um">+</button></div></div>`).join('')+(ent&&L.length?`<div class="li"><span>Taxa de entrega</span><b>${R(D.taxa)}</b></div>`:'')||'<p>Seu carrinho está vazio.</p>';
+ document.getElementById('tot').textContent=R(total());document.getElementById('totb').textContent=R(total());}
+function abre(){document.getElementById('gav').classList.add('on');document.getElementById('fundo').classList.add('on')}
+function fecha(){document.getElementById('gav').classList.remove('on');document.getElementById('fundo').classList.remove('on')}
+function envia(){const L=lista();if(!L.length)return;const tipo=document.querySelector('input[name=tipo]:checked').value;const nome=document.getElementById('fnome').value.trim(),end=document.getElementById('fend').value.trim();
+ if(!nome){alert('Coloca seu nome 🙂');return}if(tipo==='Entrega'&&!end){alert('Coloca o endereço de entrega');return}
+ let m=`*Pedido pelo site* 🍔\n\n`+L.map(x=>`${x.q}x ${x.it.nome} — ${R(x.q*x.it.preco)}`).join('\n');
+ if(tipo==='Entrega')m+=`\nTaxa de entrega — ${R(D.taxa)}`;
+ m+=`\n\n*Total: ${R(total())}*\n\n👤 ${nome}\n${tipo==='Entrega'?'🛵 Entrega: '+end:'🏃 Retirada no local'}\n💳 ${document.getElementById('fpag').value}`;
+ const o=document.getElementById('fobs').value.trim();if(o)m+=`\n📝 ${o}`;
+ location.href='https://wa.me/'+D.fone+'?text='+encodeURIComponent(m);}
+// horário + aberto agora
+(function(){const dn=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],h=new Date(),d=h.getDay(),min=h.getHours()*60+h.getMinutes();
+ document.getElementById('hor').innerHTML=[1,2,3,4,5,6,0].map(i=>{const x=D.horas[i];return`<li class="${i===d?'hoje':''}"><span>${dn[i]}</span><b>${x?x[0]+' – '+x[1]:'Fechado'}</b></li>`}).join('');
+ const t=s=>{const[a,b]=s.split(':');return+a*60+ +b};const hj=D.horas[d],on=hj&&(t(hj[1])<t(hj[0])?(min>=t(hj[0])||min<t(hj[1])):(min>=t(hj[0])&&min<t(hj[1])));
+ const el=document.getElementById('status');el.textContent=on?'Aberto agora':(hj?'Abre hoje às '+hj[0]:'Fechado hoje');if(!on)el.classList.add('f');})();
+pinta();
+</script></body></html>
