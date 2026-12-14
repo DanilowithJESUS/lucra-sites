@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nelo Auto Center · Oficina mecânica em Natal</title><meta name="description" content="A Nelo Auto Center é uma oficina mecânica na Lagoa Nova, em Natal, com estrutura para vários tipos de serviço."><meta name="robots" content="noindex">
+<meta name="theme-color" content="#2A0707">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--a:#D81E1E;--a2:#2A0707;--ink:#15181c;--mut:#5b6470;--bg:#f3f4f5;--paper:#fff;--line:#d9dde2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+.disp{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;line-height:.95;letter-spacing:.005em;text-wrap:balance}
+.demo{background:#0b0d10;color:#d6dbe1;font-size:13px;text-align:center;padding:8px 14px}.demo a{color:#ffd27a;font-weight:700}
+.topo{position:sticky;top:0;z-index:20;background:var(--a2);color:#fff}
+.topo .w{display:flex;align-items:center;gap:16px;height:64px}
+.marca{font-size:26px;text-decoration:none}
+.pill{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:4px 9px;border-radius:99px;background:rgba(255,255,255,.14)}
+.pill.on{background:#1f9d55}
+.topo nav{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em}.topo nav a{text-decoration:none;opacity:.9}
+@media(max-width:780px){.topo nav{display:none}}
+.hero{position:relative;color:#fff;min-height:560px;display:flex;align-items:flex-end;background:#000}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero .w{position:relative;padding-top:120px;padding-bottom:56px;width:100%}
+.eyebrow{font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.12em;color:#ffd27a}
+.hero h1{font-size:clamp(48px,8vw,104px);margin:12px 0 16px;max-width:900px}.hero h1 span{color:#ffd27a}
+.hero p{font-size:19px;max-width:560px;margin:0 0 22px;color:#e8ecf0}
+.nota{font-weight:700;margin-bottom:26px}.st{color:#ffc53d;letter-spacing:2px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;cursor:pointer;font:700 16px Barlow,sans-serif;padding:16px 24px;border-radius:8px;text-decoration:none}
+.btn.p{background:#25d366;color:#05301a}.btn.s{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.faixa{background:var(--a);color:#fff}.faixa ul{list-style:none;margin:0;padding:18px 0;display:flex;flex-wrap:wrap;gap:10px 36px;font-weight:700}
+.faixa li::before{content:"✓";margin-right:8px}
+section{padding:80px 0}
+.tit{margin-bottom:34px}.tit h2{font-size:clamp(40px,6vw,64px);margin:0 0 8px}.tit p{margin:0;color:var(--mut);max-width:560px;font-size:17px}
+.serv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.serv{grid-template-columns:1fr 1fr}}@media(max-width:560px){.serv{grid-template-columns:1fr}}
+.serv li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.serv h3{margin:0 0 6px;font-size:20px}.serv p{margin:0;color:var(--mut);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px;background:#ccc}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:13px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}@media(max-width:860px){.revs{grid-template-columns:1fr}}
+.rv{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.rv blockquote{margin:8px 0 12px;font-size:17px}.rv figcaption{font-weight:700;color:var(--mut);font-size:14px}
+.orc{background:var(--ink);color:#fff}.orc .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}@media(max-width:860px){.orc .w{grid-template-columns:1fr}}
+.orc .tit p{color:#b8c0ca}
+form{display:grid;gap:12px}label{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#b8c0ca}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:8px;border:1px solid #3a414a;background:#1e2329;color:#fff}
+.info{display:grid;grid-template-columns:1fr 1.3fr;gap:40px}@media(max-width:860px){.info{grid-template-columns:1fr}}
+.info h3{font-size:34px;margin:0 0 12px}
+.hor{list-style:none;margin:0;padding:0}.hor li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.hor li.hoje{color:var(--a2);font-weight:700}
+iframe{width:100%;height:320px;border:0;border-radius:12px;margin-top:12px}
+footer{background:#0b0d10;color:#aab2bc;padding:40px 0 110px}footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.flut{position:fixed;right:16px;bottom:16px;z-index:30;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head><body>
+<div class="demo">✨ Prévia criada para a Nelo Auto Center. Fotos e avaliações reais do Google; textos dos serviços são de exemplo. <a href="https://wa.me/558398908767?text=Ol%C3%A1%21%20Vi%20a%20pr%C3%A9via%20do%20site%20da%20Nelo%20Auto%20Center%20e%20quero%20saber%20mais.">Quero esse site →</a></div>
+<div class="topo"><div class="w"><a class="marca disp" href="#">Nelo Auto Center</a><span id="status" class="pill"></span>
+<nav><a href="#servicos">Serviços</a><a href="#trabalhos">Trabalhos</a><a href="#avaliacoes">Avaliações</a><a href="#orcamento">Orçamento</a></nav></div></div>
+<header class="hero"><img src="hero.jpg" alt="">
+<div class="w"><div class="eyebrow">Oficina mecânica · Lagoa Nova, Natal</div><h1 class="disp">Diagnóstico preciso, seu carro em <span>boas mãos</span></h1><p>A Nelo Auto Center é uma oficina mecânica na Lagoa Nova, em Natal, com estrutura para vários tipos de serviço.</p>
+<div class="nota"><span class="st">★★★★★</span> 4.7 no Google · 618 avaliações</div>
+<div class="cta"><a class="btn p" href="https://wa.me/5584996372704?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Nelo%20Auto%20Center%20e%20quero%20um%20or%C3%A7amento.">Pedir orçamento no WhatsApp</a><a class="btn s" href="https://maps.google.com/?cid=13513352889377097155&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Como chegar</a></div></div></header>
+<div class="faixa"><div class="w"><ul><li>Atendimento atencioso</li><li>Diagnóstico preciso</li><li>Serviço dentro do prazo</li><li>Profissionais de confiança</li></ul></div></div>
+<main>
+<section id="servicos"><div class="w"><div class="tit"><h2 class="disp">Serviços</h2><p>Atendimento transparente, diagnóstico cuidadoso e serviço feito com responsabilidade e dentro do prazo combinado.</p></div><ul class="serv"><li><h3>Suspensão e direção</h3><p>Revisão e reparo de suspensão e caixa de direção.</p></li><li><h3>Freios e ABS</h3><p>Checagem e reparo do sistema de freios, incluindo ABS.</p></li><li><h3>Embreagem e câmbio</h3><p>Serviços de embreagem e câmbio automático.</p></li><li><h3>Correia dentada</h3><p>Troca e revisão da correia dentada e itens do motor.</p></li><li><h3>Injeção e motor</h3><p>Diagnóstico e reparo de injeção eletrônica e motor.</p></li><li><h3>Revisão geral</h3><p>Revisão completa do veículo, com diagnóstico do problema.</p></li></ul></div></section>
+<section id="trabalhos" style="padding-top:0"><div class="w"><div class="tit"><h2 class="disp">Nosso trabalho</h2><p>Fotos reais da Nelo Auto Center.</p></div><div class="gal"><figure><img src="g0.jpg" alt="Veículo erguido no elevador para serviço na suspensão" loading="lazy"><figcaption>Veículo erguido no elevador para serviço na suspensão</figcaption></figure><figure><img src="g1.jpg" alt="Honda com o capô aberto na oficina" loading="lazy"><figcaption>Honda com o capô aberto na oficina</figcaption></figure><figure><img src="g2.jpg" alt="Veículo elevado para serviço na parte de baixo" loading="lazy"><figcaption>Veículo elevado para serviço na parte de baixo</figcaption></figure><figure><img src="g3.jpg" alt="Picape azul no galpão da oficina" loading="lazy"><figcaption>Picape azul no galpão da oficina</figcaption></figure><figure><img src="g4.jpg" alt="SUV escuro na área de serviço" loading="lazy"><figcaption>SUV escuro na área de serviço</figcaption></figure><figure><img src="g5.jpg" alt="Fachada da Nelo Auto Center" loading="lazy"><figcaption>Fachada da Nelo Auto Center</figcaption></figure></div></div></section>
+<section id="avaliacoes" style="padding-top:0"><div class="w"><div class="tit"><h2 class="disp">Quem já confiou</h2><p>Avaliações de clientes no Google.</p></div><div class="revs"><figure class="rv"><div class="st">★★★★★</div><blockquote>Oficina top! Bem estruturada. Atendimento ótimo e diagnóstico preciso. Muita responsabilidade também com o veículo!</blockquote><figcaption>Bruno Melo</figcaption></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>Excelente experiência na Nelo Auto Center! Desde o primeiro contato, o atendimento foi muito atencioso e transparente. O serviço foi realizado com qualidade e dentro do prazo combinado. Recomendo de olhos fechados para quem busca uma…</blockquote><figcaption>Emerson Batista</figcaption></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>Muito satisfeito com essa Loja Nelo auto peças lugar onde verdadeiramente descobriu o problema do meu carro. Indico de olhos fechados loja de total confiança oficina excepcional de primeira linha, levem seu carro pra lá pois é a loja que…</blockquote><figcaption>José Messias</figcaption></figure></div></div></section>
+<section id="orcamento" class="orc"><div class="w">
+<div class="tit"><h2 class="disp">Peça seu orçamento</h2><p>Conta rapidinho o que você precisa. A mensagem chega pronta no nosso WhatsApp e a gente responde com o valor.</p></div>
+<form onsubmit="return envia(event)"><div><label for="fn">Seu nome</label><input id="fn" autocomplete="name" required></div>
+<div><label for="fs">Serviço</label><select id="fs"><option>Suspensão e direção</option><option>Freios e ABS</option><option>Embreagem e câmbio</option><option>Correia dentada</option><option>Injeção e motor</option><option>Revisão geral</option><option>Outro</option></select></div>
+<div><label for="fd">O que você precisa</label><textarea id="fd" rows="3" placeholder="Ex.: Meu carro está com barulho na suspensão, quero um orçamento."></textarea></div>
+<button class="btn p" type="submit">Enviar pelo WhatsApp</button></form></div></section>
+<section id="onde"><div class="w info">
+<div><h3 class="disp">Horário</h3><ul class="hor" id="hor"></ul></div>
+<div><h3 class="disp">Onde estamos</h3><div>Rua dos Tororós, 142 - Galpão A - Lagoa Nova, Natal - RN, 59054-550</div><iframe src="https://maps.google.com/maps?q=Nelo%20Auto%20Center%20Rua%20dos%20Toror%C3%B3s%2C%20142%20-%20Galp%C3%A3o%20A%20-%20Lagoa%20Nova%2C%20Natal%20-%20RN%2C%2059054-550&amp;output=embed" loading="lazy" title="Mapa"></iframe></div>
+</div></section></main>
+<footer><div class="w"><div><div class="disp" style="font-size:36px;color:#fff">Nelo Auto Center</div><div>Rua dos Tororós, 142 - Galpão A - Lagoa Nova, Natal - RN, 59054-550</div></div><div>WhatsApp<br><b style="color:#fff">(84) 99637-2704</b></div></div></footer>
+<a class="btn p flut" href="https://wa.me/5584996372704?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Nelo%20Auto%20Center%20e%20quero%20um%20or%C3%A7amento." aria-label="Falar no WhatsApp">WhatsApp</a>
+<script>
+const D={"nome": "Nelo Auto Center", "fone": "5584996372704", "horas": [null, ["08:00", "18:00"], ["08:00", "18:00"], ["08:00", "18:00"], ["08:00", "18:00"], ["08:00", "18:00"], null], "servicos": [{"nome": "Suspensão e direção", "desc": "Revisão e reparo de suspensão e caixa de direção."}, {"nome": "Freios e ABS", "desc": "Checagem e reparo do sistema de freios, incluindo ABS."}, {"nome": "Embreagem e câmbio", "desc": "Serviços de embreagem e câmbio automático."}, {"nome": "Correia dentada", "desc": "Troca e revisão da correia dentada e itens do motor."}, {"nome": "Injeção e motor", "desc": "Diagnóstico e reparo de injeção eletrônica e motor."}, {"nome": "Revisão geral", "desc": "Revisão completa do veículo, com diagnóstico do problema."}]};
+function envia(ev){ev.preventDefault();const n=document.getElementById('fn').value.trim(),s=document.getElementById('fs').value,d=document.getElementById('fd').value.trim();
+ let m=`Olá! Vim pelo site e quero um orçamento.\n\n👤 ${n}\n🔧 ${s}`;if(d)m+=`\n📝 ${d}`;location.href='https://wa.me/'+D.fone+'?text='+encodeURIComponent(m);return false}
+(function(){const dn=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'],h=new Date(),d=h.getDay(),min=h.getHours()*60+h.getMinutes();
+ document.getElementById('hor').innerHTML=[1,2,3,4,5,6,0].map(i=>{const x=D.horas[i];return`<li class="${i===d?'hoje':''}"><span>${dn[i]}</span><b>${x?x[0]+' – '+x[1]:'Fechado'}</b></li>`}).join('');
+ const t=s=>{const[a,b]=s.split(':');return+a*60+ +b};const hj=D.horas[d],on=hj&&min>=t(hj[0])&&min<t(hj[1]);
+ const el=document.getElementById('status');el.textContent=on?'Aberto agora':(hj?'Abre hoje às '+hj[0]:'Fechado hoje');if(on)el.classList.add('on');})();
+</script></body></html>
